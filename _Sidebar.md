@@ -10,6 +10,8 @@ Daily Scrum 🌱</summary>
 
 <li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/2023.01.30-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0">2023.01.30.월</a></li>
 
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/2023.01.31-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0">2023.01.31.화</a></li>
+
 </ul>
 </details>
 
