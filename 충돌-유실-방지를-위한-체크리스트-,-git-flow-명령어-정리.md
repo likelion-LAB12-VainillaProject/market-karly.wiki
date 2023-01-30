@@ -32,5 +32,5 @@ develop 브랜치에서,
 
 `git flow feature finish something`
 
-하면 브랜치 삭제와 동시에 develop 브랜치에 자동 merge 됩니다. 신기.. 근데 finish 하는 시점에 start와 finish사이에서 pull 을 통한 devop 브랜치에서 코드 변경이 있었다면 또 충돌이 날 수도 있겠죠?(제가 쓴 말인데도 말이 어렵네요 ㅋㅋ)
+하면 브랜치 삭제와 동시에 develop 브랜치에 자동 merge 됩니다. 신기.. start이후, finish이전에 develop 브랜치에서  pull 을 통한 코드 변경이 있었다면 또 충돌이 날 수도 있겠죠?(제가 쓴 말인데도 말이 어렵네요 ㅋㅋ)
 
