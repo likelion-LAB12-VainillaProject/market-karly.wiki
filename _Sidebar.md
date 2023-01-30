@@ -1,0 +1,23 @@
+<h1 > <a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki">Home</a> </h1>
+
+<h1> 🗓️ Agile Process </h1>
+
+<details> 
+<summary>
+Daily Scrum 🌱</summary>
+<ul>
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/2023.01.29-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0">2023.01.29.일</a></li>
+
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/LAB12/wiki/2023.01.30-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0">2023.01.30.월</a></li>
+
+</ul>
+</details>
+
+<h1> 💡 Ground Rule </h1>
+<ul>
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-(Commit-Convention)">✅ 커밋 컨벤션</a></li>
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-(Code-Convention)">✅ 코드 컨벤션</a></li>
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-(Git-Flow)">✅ 브랜치 전략</a></li>
+</ul>
+
+
