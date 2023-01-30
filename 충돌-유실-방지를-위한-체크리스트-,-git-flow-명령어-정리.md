@@ -1,6 +1,8 @@
 ## ✅ At first,
-vs 코드를 켜고, 프로젝 폴더에 들어오면 자고 일어난 동안 merge 가 일어났을 수도 있으니, 
-develop 브랜치로 되어 있는 상태에서, 
+- vs 코드를 켜고,
+- 프로젝 폴더에 들어오면 
+- 자고 일어난 동안 merge 가 일어났을 수도 있으니, 
+- develop 브랜치로 되어 있는 상태에서, 
 
 `git pull upstream develop`
 
