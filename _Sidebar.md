@@ -16,14 +16,14 @@ Daily Scrum 🌱</summary>
 </ul>
 </details>
 
-<h1> 💡 Ground Rule </h1>
+<h1> 💥 Ground Rule </h1>
 <ul>
 <li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-(Commit-Convention)">✅ 커밋 컨벤션</a></li>
 <li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-(Code-Convention)">✅ 코드 컨벤션</a></li>
 <li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-(Git-Flow)">✅ 브랜치 전략</a></li>
 </ul>
 
-<h1>Tips</h1>
+<h1> 💡 Tips</h1>
 <ul>
 <li><a href ="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%B6%A9%EB%8F%8C-%EC%9C%A0%EC%8B%A4-%EB%B0%A9%EC%A7%80%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-,-git-flow-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC">✅ 충돌/유실 방지를 위한 체크리스트</a></li>
 </ul>
