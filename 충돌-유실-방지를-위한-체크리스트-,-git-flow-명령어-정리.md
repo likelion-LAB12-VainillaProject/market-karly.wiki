@@ -1,18 +1,18 @@
-# ✅ At first,
+## ✅ At first,
 vs 코드를 켜고, 프로젝 폴더에 들어오면 자고 일어난 동안 merge 가 일어났을 수도 있으니, 
 develop 브랜치로 되어 있는 상태에서, 
 
 `git pull upstream develop`
 
-# ✅ When PR,
+## ✅ When PR,
 가장 최근 내 로컬 스토리지의 pull 시점 ~ 현재 사이에 merge가 일어났다면 충돌이 날 수도 있으므로, merge 타이밍을 인지하고 있기.
 
-# ✅ When leave,
+## ✅ When leave,
 vs 코드를 종료하기 전, 코드 유실 방지를 위해 내 깃헙 리모트 저장소에 push 하기.
 - commit까지만 하면, 브랜치가 의도치 않게 삭제되거나 오류가 발생했을 때 코드가 유실 될 수 있음(실제로 가끔 일어나는 일)
 
 
-# git flow
+## git flow
 https://youtu.be/0MeVEaDz2vQ
 야무쌤영상에 잘 나와있습니다. 그냥 이거 정리 해 봤습니다.
 
