@@ -1,6 +1,7 @@
 ## 📌 Naming Convention
 
-BEM 참고
+<a href = "https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/0201-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98%EA%B3%BC-BEM-%EC%A0%95%EB%A6%AC">BEM</a>
+
 
 - https://tech.elysia.land/%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98-bem-b291ba7bff01
 - https://nykim.work/15
