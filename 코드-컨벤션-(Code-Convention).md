@@ -1,6 +1,6 @@
 ## 📌 Naming Convention
 
-<a href = "https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/0201-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98%EA%B3%BC-BEM-%EC%A0%95%EB%A6%AC">BEM</a>
+<a href = "https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/0201-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98%EA%B3%BC-BEM-%EC%A0%95%EB%A6%AC">BEM과 코드 통합을 위한 노력과 더 많은 할 일</a>
 
 
 - https://tech.elysia.land/%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98-bem-b291ba7bff01
