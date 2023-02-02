@@ -3,7 +3,7 @@
 - commit 이 이루어진 상태에서 진행!
 
 # PR이 충돌날지 안날지 로컬에서 확인하는 방법
-##1. 
+## 1. 
 
 - Local develop 브랜치 에서
 - upstream develop 브렌치 를
