@@ -34,6 +34,6 @@ Daily Scrum 🌱</summary>
 
 <li><a href ="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EA%B0%84%EB%8B%A8%ED%95%9C-%ED%94%BC%EA%B7%B8%EB%A7%88-Tip">✅ 오티에서 알려주신 피그마 팁</a></li>
 <li><a href ="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%B6%A9%EB%8F%8C-%EC%9C%A0%EC%8B%A4-%EB%B0%A9%EC%A7%80%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-,-git-flow-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC">✅ 충돌/유실 방지를 위한 체크리스트</a></li>
-<li><a href ="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%B6%A9%EB%8F%8C-%EC%9C%A0%EC%8B%A4-%EB%B0%A9%EC%A7%80%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-,-git-flow-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC">✅ 충돌 발생시 시도해 볼 수 있는 것들</a></li>
+<li><a href ="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%B6%A9%EB%8F%8C-%EC%8B%9C%EC%97%90-%EC%8B%9C%EB%8F%84%ED%95%B4-%EB%B3%BC-%EC%88%98-%EC%9E%88%EB%8A%94-%EA%B2%83%EB%93%A4!">✅ 충돌 발생시 시도해 볼 수 있는 것들</a></li>
 </ul>
 
