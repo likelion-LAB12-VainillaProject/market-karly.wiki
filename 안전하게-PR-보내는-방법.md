@@ -21,6 +21,6 @@
 - feature 브랜치 를
 - merge 시행
 
-=> 💥 충돌 시 코드 비교 후 수정
+=> 💥 <a href ="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%B6%A9%EB%8F%8C-%EC%8B%9C%EC%97%90-%EC%8B%9C%EB%8F%84%ED%95%B4-%EB%B3%BC-%EC%88%98-%EC%9E%88%EB%8A%94-%EA%B2%83%EB%93%A4!">충돌 시</a> 코드 비교 후 수정
 
 => ✅ 성공 시 upstream 에 PR 
