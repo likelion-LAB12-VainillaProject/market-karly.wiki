@@ -37,4 +37,3 @@ Daily Scrum 🌱</summary>
 <li><a href ="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%B6%A9%EB%8F%8C-%EC%9C%A0%EC%8B%A4-%EB%B0%A9%EC%A7%80%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8-,-git-flow-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC">✅ 충돌 발생시 시도해 볼 수 있는 것들</a></li>
 </ul>
 
-https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%95%88%EC%A0%84%ED%95%98%EA%B2%8C-PR-%EB%B3%B4%EB%82%B4%EB%8A%94-%EB%B0%A9%EB%B2%95
