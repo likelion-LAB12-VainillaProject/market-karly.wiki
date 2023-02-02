@@ -34,13 +34,4 @@ develop 브랜치에서,
 
 하면 브랜치 삭제와 동시에 develop 브랜치에 자동 merge 됩니다. 신기.. start이후, finish이전에 develop 브랜치에서  pull 을 통한 코드 변경이 있었다면 또 충돌이 날 수도 있겠죠?(제가 쓴 말인데도 말이 어렵네요 ㅋㅋ)
 
-## 💥 pull 충돌이 일어났을 때 강제로 덮어쓰기
 
-⚠ 아래 명령어는 upstream에 있는 내용을 강제로 내 로컬에 '덮어쓰기' 하는 코드입니다. 원래 로컬에서 작업하던 내용이 날라가 버리는 코드이므로 주의해서 사용해 주세요
-(이하 명령어를 통해 유실된 코드는 백업이 안되어 있었다면 복구가.. 어렵습니다)
-
-```
-git fetch upstream
-git reset --hard upstream/develop
-git pull upstream develop
-```
