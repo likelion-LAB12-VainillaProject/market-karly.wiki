@@ -15,6 +15,7 @@
 vs 코드를 종료하기 전, 코드 유실 방지를 위해 내 깃헙 리모트 저장소에 push 하기.
 - commit까지만 하면, 브랜치가 의도치 않게 삭제되거나 오류가 발생했을 때 코드가 유실 될 수 있음(실제로 가끔 일어나는 일)
 
+## <a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%95%88%EC%A0%84%ED%95%98%EA%B2%8C-PR-%EB%B3%B4%EB%82%B4%EB%8A%94-%EB%B0%A9%EB%B2%95"> ✅ 안전하게 PR 보내기 </a>
 
 ## git flow
 https://youtu.be/0MeVEaDz2vQ
