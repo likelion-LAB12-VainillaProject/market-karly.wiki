@@ -1,7 +1,7 @@
 
 # Welcome to the LAB12 market-karly wiki!🙌
 
-## 구성원
+## 🌱 구성원
 |김대웅|김진희|변혜빈|이원준|정보화|
 |------|---|---|---|---|
 |<a href="https://github.com/CALKO9611"><img src="https://avatars.githubusercontent.com/u/89835647?s=70&v=4" width="100"/></a>|<a href="https://github.com/kyuran6"><img src="https://avatars.githubusercontent.com/u/119389578?s=70&v=4" width="100"/></a>|<a href="https://github.com/HYBEN09"><img src="https://avatars.githubusercontent.com/u/104710243?s=70&v=4" width="100"/></a>|<a href="https://github.com/copiCat0"><img src="https://avatars.githubusercontent.com/u/80018207?v=4" width="100"/></a>|<a href="https://github.com/bellaru2022"><img src="https://avatars.githubusercontent.com/u/108967196?s=70&v=4" width="100"/></a>
@@ -10,7 +10,7 @@
 2023.1.27 ~ 2023.2.9
 
 
-## 데일리 스크럼
+## ☘️ 데일리 스크럼
 
 |[1/27](https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/2023.01.27-%EA%B8%88)|[1/29](https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/2023.01.27-%EA%B8%88)|[1/30](https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/2023.01.30-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)|[1/31](https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/2023.01.31-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)|
 |:---:|:---:|:---:|:---:|
