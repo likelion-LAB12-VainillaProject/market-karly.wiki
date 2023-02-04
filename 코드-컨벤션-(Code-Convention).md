@@ -1,10 +1,9 @@
 ## 📌 Naming Convention
 
-<a href = "https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/0201-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98%EA%B3%BC-BEM-%EC%A0%95%EB%A6%AC">BEM과 코드 통합을 위한 노력과 더 많은 할 일</a>
-
-
 - https://tech.elysia.land/%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98-bem-b291ba7bff01
-- https://nykim.work/15
+
+<a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%A0%91%EA%B7%BC%EC%84%B1-%ED%96%A5%EC%84%B1-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8">접근성 체크리스트</a>
+
 
 1. 변수, 함수, 인스턴스를 작성할 때는 Camel Case(카멜 케이스)를 사용합니다.
 
