@@ -1,7 +1,5 @@
 ## 📌 Naming Convention
 
-- https://tech.elysia.land/%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98-bem-b291ba7bff01
-
 ## - <a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%A0%91%EA%B7%BC%EC%84%B1-%ED%96%A5%EC%84%B1-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8">접근성 체크리스트</a>
 
 
