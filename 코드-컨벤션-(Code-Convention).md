@@ -5,6 +5,7 @@
 ## <a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/%EC%A0%91%EA%B7%BC%EC%84%B1-%ED%96%A5%EC%84%B1-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8">접근성 체크리스트</a>
 
 
+---
 1. 변수, 함수, 인스턴스를 작성할 때는 Camel Case(카멜 케이스)를 사용합니다.
 
 ```
