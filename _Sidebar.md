@@ -21,7 +21,13 @@ Daily Scrum 🌱</summary>
 
 <li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/2023.02.04-%EB%8D%B0%EC%9D%BC%EB%A6%AC%ED%9A%8C%EA%B3%A0">2023.02.04.토</a></li>
 
-<li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/2023.02.05-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0">2023.02.05.일</a></li>
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/2023.02.05-%EB%8D%B0%EC%9D%BC%EB%A6%AC%ED%9A%8C%EA%B3%A0">2023.02.05.일</a></li>
+
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/2023.02.06-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0">2023.02.06.월</a></li>
+
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/2023.02.07-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0">2023.02.07.화</a></li>
+
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/market-karly/wiki/2023.02.08-%EB%A7%88%EC%A7%80%EB%A7%89-%ED%9A%8C%EA%B3%A0">2023.02.08.수</a></li>
 
 
 
